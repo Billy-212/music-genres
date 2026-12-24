@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Полка жанров</title>
+<meta name="description" content="Десять музыкальных жанров: чем они отличаются, кто их создал и как они звучат.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2317171a'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23d7331f'/%3E%3Ccircle cx='16' cy='16' r='1.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Unbounded:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="view"></main>
+<footer class="band foot">
+  <p>Подборка артистов и альбомов авторская: у «лучших» нет точного списка. Темп указан примерно. Обложки и 30-секундные фрагменты предоставлены каталогом Apple Music, права принадлежат их владельцам.</p>
+</footer>
+<section id="player" aria-label="Плеер" hidden>
+  <img id="p-art" alt="" width="56" height="56">
+  <div class="p-text"><strong id="p-name"></strong><span id="p-by"></span></div>
+  <div class="p-ctl">
+    <button id="p-prev" aria-label="Предыдущий трек"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+    <button id="p-play" aria-label="Пауза"></button>
+    <button id="p-next" aria-label="Следующий трек"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+  </div>
+  <div class="p-seek"><input id="p-seek" type="range" min="0" max="30" step="0.1" value="0" aria-label="Перемотка"><span id="p-time">0:00</span></div>
+  <p id="p-msg" role="status"></p>
+</section>
+<audio id="audio" preload="none"></audio>
+<noscript>Чтобы открыть полку жанров, включите JavaScript.</noscript>
+<script src="genres.js"></script>
+<script src="albums.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
